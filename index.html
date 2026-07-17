@@ -1,0 +1,183 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alpenglow Gear Co.</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Arial,sans-serif;background:#050505;color:#fff}a{color:inherit;text-decoration:none}button{font:inherit}
+.wrap{width:min(1400px,calc(100% - 20px));margin:10px auto 30px}
+header{position:sticky;top:10px;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border:1px solid #5b211a;border-radius:999px;background:#090909dc;backdrop-filter:blur(16px);box-shadow:0 0 30px #ff3b1f22}
+.brand{font-weight:900}nav{display:flex;gap:8px;align-items:center}nav a,#openCart{padding:10px 14px;border-radius:999px;font-weight:800;font-size:13px}#openCart{border:1px solid #8f2e21;background:#3a100d;color:#fff}
+.hero{min-height:820px;margin-top:15px;border-radius:30px;display:flex;align-items:end;overflow:hidden;background:linear-gradient(180deg,#0001,#0004 45%,#000e),url("waterfall.png") center/cover no-repeat;box-shadow:0 25px 70px #000}
+.hero>div{padding:clamp(28px,6vw,80px);max-width:830px}.eyebrow{color:#ff7654;font-size:12px;font-weight:900;letter-spacing:.18em;margin-bottom:16px}h1{font-size:clamp(52px,8vw,104px);line-height:.9}.hero p{margin-top:22px;font-size:20px;line-height:1.6;color:#e8ded7}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{padding:16px 22px;border-radius:999px;background:#111c;border:1px solid #ffffff25;font-weight:900}.primary{background:linear-gradient(135deg,#ff613c,#a9140e);border-color:#ff7b57}
+section{margin-top:18px;padding:clamp(25px,5vw,65px);border:1px solid #ffffff12;border-radius:30px;background:linear-gradient(145deg,#141416,#080809)}.head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}.head h2{font-size:clamp(36px,5vw,68px);line-height:.96;max-width:850px}.head>p{max-width:460px;color:#b9afa8;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{overflow:hidden;border:1px solid #ffffff12;border-radius:22px;background:#0c0c0f;transition:.2s}.product:hover{transform:translateY(-5px);border-color:#ff5a3b77;box-shadow:0 20px 45px #0008,0 0 25px #ff3b1f18}.pic{height:330px;padding:24px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#f1f0ee}.pic img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:center}.copy{position:relative;z-index:2;min-height:176px;padding:20px;background:#0c0c0f}.copy small{color:#ff7654;font-weight:900;letter-spacing:.14em}.copy h3{margin-top:9px;font-size:24px;line-height:1.08}.copy{display:flex;flex-direction:column}.buy{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:20px}.buy strong{font-size:21px}.buy button{padding:11px 14px;border:0;border-radius:999px;background:linear-gradient(135deg,#ff5a38,#9f120d);color:#fff;font-weight:900}
+.rentals,.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}.rental,.card{overflow:hidden;border:1px solid #ffffff12;border-radius:22px;background:#0d0d0f}.rental .media{height:360px;padding:28px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#f2f1ee}.rental img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:center}.rental .text{position:relative;z-index:2;min-height:210px;padding:26px;background:#0d0d0f}.card{padding:24px}.rental h3,.card h3{font-size:29px}.rental .text{display:flex;flex-direction:column}.rental .text .btn{align-self:flex-start;margin-top:auto}.rental p{margin:12px 0 22px;color:#b9afa8;line-height:1.6}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{padding:22px;min-height:210px;border:1px solid #ffffff12;border-radius:20px;background:radial-gradient(circle at 90% 10%,#ff3c1f25,transparent 30%),#0c0c0f}.step b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#a91b12}.step h3{margin-top:30px;font-size:23px}.step p{margin-top:9px;color:#b9afa8;line-height:1.5}.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{padding:10px 13px;border:1px solid #ff6b4528;border-radius:999px;background:#ffffff08;font-size:13px;font-weight:800}
+.list{margin-top:16px}.list a,.list div{display:flex;justify-content:space-between;gap:18px;padding:15px 0;border-bottom:1px solid #ffffff12}
+.map-card{margin-top:18px;overflow:hidden;border:1px solid #ffffff12;border-radius:22px;background:#0d0d0f}
+.map-top{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:24px}
+.map-top h3{font-size:29px}.map-top p{margin-top:8px;color:#b9afa8;line-height:1.5}
+.map-frame{height:420px;background:#111}.map-frame iframe{display:block;width:100%;height:100%;border:0}
+.directions-btn{flex:0 0 auto;padding:14px 18px;border-radius:999px;background:linear-gradient(135deg,#ff613c,#a9140e);border:1px solid #ff7b57;color:#fff;font-weight:900}
+footer{display:flex;justify-content:space-between;padding:22px 8px;color:#756d68;font-size:12px}
+#cart{position:fixed;top:0;right:-430px;width:min(420px,100%);height:100vh;z-index:100;padding:24px;background:#09090b;border-left:1px solid #ff5b3935;transition:.25s;overflow:auto}#cart.open{right:0}.cartHead{display:flex;justify-content:space-between;align-items:center}#closeCart{border:0;background:none;color:#fff;font-size:28px}#cartItems{display:grid;gap:10px;margin-top:22px}.cartItem{padding:14px;border:1px solid #ffffff12;border-radius:14px;background:#121214}.total{display:flex;justify-content:space-between;margin-top:22px;padding-top:16px;border-top:1px solid #ffffff18;font-size:20px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){header{position:relative;border-radius:22px}nav a{display:none}.hero{min-height:740px;background-position:68% center}.head,.rentals,.contact{display:grid;grid-template-columns:1fr}.rental .media{height:300px;padding:22px}.rental .text{min-height:200px}.grid,.steps{grid-template-columns:1fr}.pic{height:300px;padding:20px}.map-top{display:grid;grid-template-columns:1fr}.directions-btn{justify-self:start}.map-frame{height:340px}footer{flex-direction:column;gap:8px}}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="#home">Alpenglow Gear Co.</a><nav><a href="#shop">Shop</a><a href="#rentals">Rentals</a><a href="#consign">Consign</a><a href="#contact">Contact</a><button id="openCart">Cart · <span id="count">0</span></button></nav></header>
+<main>
+<div class="hero" id="home"><div><div class="eyebrow">OUTDOOR GEAR NEAR YOSEMITE</div><h1>Gear up for Yosemite!</h1><p>New gear, used gear, consignment, rentals, and locally designed Yosemite goods — all from Oakhurst, California.</p><div class="actions"><a class="btn primary" href="#shop">Shop Yosemite Collection</a><a class="btn" href="#rentals">Rent Equipment</a><a class="btn" href="#consign">Become a Consigner</a></div></div></div>
+<section id="shop"><div class="head"><div><div class="eyebrow">FEATURED YOSEMITE COLLECTION</div><h2>Take a piece of Yosemite home.</h2></div><p>Twelve unique locally themed stickers and magnets, ready to add to cart directly from each product card.</p></div><div class="grid"><article class="product">
+      <div class="pic"><img src="product-01-yosemite-wildflowers.webp" alt="Vinyl Magnet Carabiner"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Vinyl Magnet Carabiner</h3>
+        <div class="buy">
+          <strong>$4.25</strong>
+          <button data-name="Vinyl Magnet Carabiner" data-price="4.25">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-02-yosemite-valley-magnet.webp" alt="Vinyl Magnet Yosemite"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Vinyl Magnet Yosemite</h3>
+        <div class="buy">
+          <strong>$4.25</strong>
+          <button data-name="Vinyl Magnet Yosemite" data-price="4.25">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-03-half-dome-sticker.webp" alt="Half Dome Sticker"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Half Dome Sticker</h3>
+        <div class="buy">
+          <strong>$4.00</strong>
+          <button data-name="Half Dome Sticker" data-price="4.00">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-04-yosemite-oval-magnet.webp" alt="Vinyl Magnet Yosemite Oval"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Vinyl Magnet Yosemite Oval</h3>
+        <div class="buy">
+          <strong>$4.25</strong>
+          <button data-name="Vinyl Magnet Yosemite Oval" data-price="4.25">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-05-hiking-boot-sticker.webp" alt="Hiking Boot Sticker"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Hiking Boot Sticker</h3>
+        <div class="buy">
+          <strong>$3.25</strong>
+          <button data-name="Hiking Boot Sticker" data-price="3.25">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-06-climbing-shoe-sticker.webp" alt="Climbing Shoe Sticker"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Climbing Shoe Sticker</h3>
+        <div class="buy">
+          <strong>$3.25</strong>
+          <button data-name="Climbing Shoe Sticker" data-price="3.25">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-07-poppy-sticker.webp" alt="Poppy Sticker"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Poppy Sticker</h3>
+        <div class="buy">
+          <strong>$3.25</strong>
+          <button data-name="Poppy Sticker" data-price="3.25">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-08-mountain-lion-skull.webp" alt="Oakhurst Mountain Lion Skull Sticker"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Oakhurst Mountain Lion Skull Sticker</h3>
+        <div class="buy">
+          <strong>$3.50</strong>
+          <button data-name="Oakhurst Mountain Lion Skull Sticker" data-price="3.50">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-09-purple-half-dome.webp" alt="Purple Half Dome Sticker"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Purple Half Dome Sticker</h3>
+        <div class="buy">
+          <strong>$4.00</strong>
+          <button data-name="Purple Half Dome Sticker" data-price="4.00">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-11-yosemite-pastel.webp" alt="Yosemite Pastel Sticker"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Yosemite Pastel Sticker</h3>
+        <div class="buy">
+          <strong>$4.00</strong>
+          <button data-name="Yosemite Pastel Sticker" data-price="4.00">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-12-yosemite-carabiner.webp" alt="Yosemite Carabiner Sticker"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Yosemite Carabiner Sticker</h3>
+        <div class="buy">
+          <strong>$4.00</strong>
+          <button data-name="Yosemite Carabiner Sticker" data-price="4.00">Add to Cart</button>
+        </div>
+      </div>
+    </article><article class="product">
+      <div class="pic"><img src="product-14-fungi-floral.webp" alt="Yosemite Sticker Fungi & Floral"></div>
+      <div class="copy">
+        <small>YOSEMITE COLLECTION</small>
+        <h3>Yosemite Sticker Fungi & Floral</h3>
+        <div class="buy">
+          <strong>$4.00</strong>
+          <button data-name="Yosemite Sticker Fungi & Floral" data-price="4.00">Add to Cart</button>
+        </div>
+      </div>
+    </article></div></section>
+<section id="rentals"><div class="head"><div><div class="eyebrow">CURRENT RENTALS</div><h2>Reserve the equipment you need.</h2></div><p>Call to confirm current availability and pickup time.</p></div><div class="rentals">
+<article class="rental"><div class="media"><img src="crash-pad.webp" alt="Bouldering crash pad"></div><div class="text"><h3>Bouldering Crash Pads</h3><p>$20–$25 per day. Multiple pad sizes available.</p><a class="btn primary" href="tel:+15598008099">Reserve by Phone</a></div></article>
+<article class="rental"><div class="media"><img src="snowshoes.webp" alt="Snowshoes"></div><div class="text"><h3>Snowshoe Rentals</h3><p>$25 per day. Seasonal availability may change.</p><a class="btn" href="tel:+15598008099">Check Availability</a></div></article></div></section>
+<section id="consign"><div class="head"><div><div class="eyebrow">CONSIGNMENT</div><h2>Bring it in. Price it. Sell it. Earn 60%.</h2></div><p>Clean, quality, name-brand outdoor gear is considered across all seasons.</p></div><div class="steps">
+<div class="step"><b>1</b><h3>Wash Your Gear</h3><p>Bring clothing and equipment in clean and ready for resale.</p></div><div class="step"><b>2</b><h3>Bring It In</h3><p>Camping gear, seasonal clothing, tents, stoves, sleeping bags, and pads are welcome.</p></div><div class="step"><b>3</b><h3>Price It Together</h3><p>Set a fair price based on condition, season, and demand.</p></div><div class="step"><b>4</b><h3>Receive 60%</h3><p>Earn 60% of each sale or use store credit for future purchases.</p></div></div>
+<div class="pills"><span class="pill">Patagonia</span><span class="pill">The North Face</span><span class="pill">Columbia</span><span class="pill">Mountain Hardwear</span><span class="pill">Arc'teryx</span><span class="pill">Smartwool</span><span class="pill">Pendleton</span><span class="pill">Outdoor Research</span><span class="pill">Backcountry</span><span class="pill">Royal Robbins</span><span class="pill">Petzl</span><span class="pill">Black Diamond</span></div></section>
+<section id="contact"><div class="head"><div><div class="eyebrow">VISIT ALPENGLOW</div><h2>Stop in before the next adventure.</h2></div><p>Located just outside Yosemite in Oakhurst, California.</p></div><div class="contact"><div class="card"><h3>Store Information</h3><div class="list"><a href="tel:+15598008099"><span>Phone</span><b>559-800-8099</b></a><a href="mailto:alpenglowgearco@gmail.com"><span>Email</span><b>alpenglowgearco@gmail.com</b></a><a target="_blank" href="https://www.google.com/maps/search/?api=1&query=40680+Hwy+41+Oakhurst+CA"><span>Address</span><b>40680 Hwy 41, Oakhurst, CA</b></a></div></div><div class="card"><h3>Store Hours</h3><div class="list"><div><span>Sunday</span><b>10:00–5:30</b></div><div><span>Monday</span><b>Closed</b></div><div><span>Tuesday</span><b>Closed</b></div><div><span>Wednesday</span><b>10:00–5:30</b></div><div><span>Thursday</span><b>10:00–5:30</b></div><div><span>Friday</span><b>10:00–5:30</b></div><div><span>Saturday</span><b>9:00–5:30</b></div></div></div>
+<div class="map-card">
+  <div class="map-top">
+    <div>
+      <h3>Find Us in Oakhurst</h3>
+      <p>40680 Hwy 41, Oakhurst, CA — conveniently located on the way to Yosemite.</p>
+    </div>
+    <a class="directions-btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&destination=40680+Hwy+41+Oakhurst+CA">Get Directions</a>
+  </div>
+  <div class="map-frame">
+    <iframe
+      title="Google Map showing Alpenglow Gear Co. in Oakhurst, California"
+      src="https://www.google.com/maps?q=40680+Hwy+41,+Oakhurst,+CA&output=embed"
+      loading="lazy"
+      allowfullscreen
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</div>
+</section>
+</main><footer><span>Alpenglow Gear Co. storefront concept</span><span>Created by Charles Brown • Oakhurst, California</span></footer></div>
+<aside id="cart"><div class="cartHead"><h2>Your Cart</h2><button id="closeCart">×</button></div><div id="cartItems"><p>Your cart is empty.</p></div><div class="total"><span>Total</span><b id="total">$0.00</b></div></aside>
+<script>
+const cart=[],$=s=>document.querySelector(s),panel=$("#cart"),items=$("#cartItems"),total=$("#total"),count=$("#count");
+$("#openCart").onclick=()=>panel.classList.add("open");$("#closeCart").onclick=()=>panel.classList.remove("open");
+document.querySelectorAll(".buy button").forEach(b=>b.onclick=()=>{cart.push({name:b.dataset.name,price:+b.dataset.price});render();panel.classList.add("open")});
+function render(){count.textContent=cart.length;items.innerHTML=cart.length?cart.map(x=>`<div class="cartItem"><b>${x.name}</b><p>$${x.price.toFixed(2)}</p></div>`).join(""):"<p>Your cart is empty.</p>";total.textContent="$"+cart.reduce((s,x)=>s+x.price,0).toFixed(2)}
+</script></body></html>
